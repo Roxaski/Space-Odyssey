@@ -179,12 +179,6 @@ article .img-container {
 .lightbox > img.active {
     display: block;
 }
-.lightbox > img.zoom {
-    transform: scale(1.5);
-}
-.lightbox > img.drag {
-    transition: none;
-}
 .lightbox .btn {
     position: absolute;
     top: 50%;
@@ -227,9 +221,9 @@ article .img-container {
     pointer-events: auto;
     transition: opacity 150ms ease;
 }
-@media (hover: hover) {
-    .lightbox > img.zoom {
-        transform: scale(1.25);
+@media (hover: none) {
+    .lightbox .btn {
+        display: none;
     }
 }
 @media screen and (max-width: 1135px) {
@@ -301,15 +295,9 @@ article .img-container {
     .links,
     .links ul li a::before,
     .bars::before,
-    .bars::after {
-        transition: none;
-    }
-    .lightbox > img {
-        transition: none;
-    }
-    .article-overlay {
-        transition: none;
-    }
+    .bars::after,
+    .lightbox > img,
+    .article-overlay,
     .article-overlay.active {
         transition: none;
     }

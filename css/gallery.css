@@ -309,15 +309,9 @@ nav.menu-open .hamburger-menu .bars::after {
     .links,
     .links ul li a::before,
     .bars::before,
-    .bars::after {
-        transition: none;
-    }
-    .lightbox > img {
-        transition: none;
-    }
-    .gallery-overlay {
-        transition: none;
-    }
+    .bars::after,
+    .lightbox > img,
+    .gallery-overlay,
     .gallery-overlay.active {
         transition: none;
     }
