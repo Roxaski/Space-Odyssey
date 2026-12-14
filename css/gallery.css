@@ -17,13 +17,15 @@
     --grey: #bab6b6;
     --offWhite: #e8e5e5;
 }
+html {
+    scrollbar-gutter: stable;
+}
 body {
     width: 100%;
     max-width: 90rem;
     margin: 0 auto;
     min-height: 100vh;
     background-color: var(--darkNavy);
-    scrollbar-gutter: stable;
     font-family: 'Montserrat', sans-serif;
     padding-bottom: 1.5rem;
     cursor: default;
@@ -160,7 +162,6 @@ nav.menu-open .hamburger-menu .bars::after {
     transform: translate(-50%, -50%);
     width: 65vw;
     height: 85vh;
-    touch-action: none;
     pointer-events: none;
     z-index: 3;
 }
@@ -181,12 +182,6 @@ nav.menu-open .hamburger-menu .bars::after {
 }
 .lightbox > img.active {
     display: block;
-}
-.lightbox > img.zoom {
-    transform: scale(1.5);
-}
-.lightbox > img.drag {
-    transition: none;
 }
 .lightbox .btn {
     position: absolute;
@@ -221,7 +216,6 @@ nav.menu-open .hamburger-menu .bars::after {
     inset: 0;
     width: 100%;
     height: 100%;
-    touch-action: none;
     background: var(--darkNavy);
     z-index: 2;
 }
@@ -229,11 +223,6 @@ nav.menu-open .hamburger-menu .bars::after {
     opacity: 1;
     pointer-events: auto;
     transition: opacity 150ms ease;
-}
-@media (hover: hover) {
-    .lightbox > img.zoom {
-        transform: scale(1.25);
-    }
 }
 @media (hover: none) {
     .lightbox .btn {
